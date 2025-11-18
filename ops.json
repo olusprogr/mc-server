@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "ae9a8b50-195e-4744-b491-759a90ad6a6b",
+    "name": "IRBD",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "5f974d29-3dce-497f-bd6f-f68c84d59d6b",
+    "name": "9to5_SlaveWorker",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "f646ed58-72e4-4b53-b15e-82b4f282e7b5",
+    "name": "Olus_main",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
